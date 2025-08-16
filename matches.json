@@ -1,0 +1,442 @@
+[
+  {
+    "teams": [
+      "Mallorca  ",
+      "FC Barcelona  "
+    ],
+    "achievements": {
+      "local_win": "9.22",
+      "draw": "5.41",
+      "away_win": "1.355"
+    }
+  },
+  {
+    "teams": [
+      "AS Monaco  ",
+      "Le Havre  "
+    ],
+    "achievements": {
+      "local_win": "1.33",
+      "draw": "5.77",
+      "away_win": "9.45"
+    }
+  },
+  {
+    "teams": [
+      "Wolverhampton Wanderers  ",
+      "Manchester City  "
+    ],
+    "achievements": {
+      "local_win": "44",
+      "draw": "17",
+      "away_win": "1.03"
+    }
+  },
+  {
+    "teams": [
+      "Vitoria Guimaraes  ",
+      "Estoril Praia  "
+    ],
+    "achievements": {
+      "local_win": "2.09",
+      "draw": "3.26",
+      "away_win": "4.07"
+    }
+  },
+  {
+    "teams": [
+      "Akhmat  ",
+      "Krylia Sovetov  "
+    ],
+    "achievements": {
+      "local_win": "2.06",
+      "draw": "3.416",
+      "away_win": "3.97"
+    }
+  },
+  {
+    "teams": [
+      "Burkina Faso  ",
+      "Madagascar  "
+    ],
+    "achievements": {
+      "local_win": "7.34",
+      "draw": "4.11",
+      "away_win": "1.5"
+    }
+  },
+  {
+    "teams": [
+      "República Centroafricana  ",
+      "Tanzania  "
+    ],
+    "achievements": {
+      "local_win": "5.85",
+      "draw": "2.78",
+      "away_win": "1.94"
+    }
+  },
+  {
+    "teams": [
+      "Energie Cottbus  ",
+      "Hannover 96  "
+    ],
+    "achievements": {
+      "local_win": "1.64",
+      "draw": "3.21",
+      "away_win": "7.65"
+    }
+  },
+  {
+    "teams": [
+      "FC Lübeck  ",
+      "Darmstadt 98  "
+    ],
+    "achievements": {
+      "local_win": "49",
+      "draw": "10.3",
+      "away_win": "1.07"
+    }
+  },
+  {
+    "teams": [
+      "Sportfreunde Lotte  ",
+      "SC Freiburg  "
+    ],
+    "achievements": {
+      "local_win": "96",
+      "draw": "13",
+      "away_win": "1.035"
+    }
+  },
+  {
+    "teams": [
+      "Platense  ",
+      "San Lorenzo de Almagro  "
+    ],
+    "achievements": {
+      "local_win": "1.38",
+      "draw": "4.36",
+      "away_win": "9.57"
+    }
+  },
+  {
+    "teams": [
+      "Mechelen  ",
+      "KRC Gent  "
+    ],
+    "achievements": {
+      "local_win": "1.595",
+      "draw": "3.86",
+      "away_win": "6.87"
+    }
+  },
+  {
+    "teams": [
+      "Excelsior  ",
+      "Feyenoord  "
+    ],
+    "achievements": {
+      "local_win": "17.6",
+      "draw": "7.25",
+      "away_win": "1.195"
+    }
+  },
+  {
+    "teams": [
+      "Kocaelispor  ",
+      "Samsunspor  "
+    ],
+    "achievements": {
+      "local_win": "7.13",
+      "draw": "2.296",
+      "away_win": "2.096"
+    }
+  },
+  {
+    "teams": [
+      "Skupski/Salisbury (5) ",
+      "Musetti/Sonego  "
+    ],
+    "achievements": {
+      "local_win": "1.475",
+      "draw": "-",
+      "away_win": "2.675"
+    }
+  },
+  {
+    "teams": [
+      "Australia  ",
+      "Irán  "
+    ],
+    "achievements": {
+      "local_win": "1.87",
+      "draw": "1.93",
+      "away_win": "1.92"
+    }
+  },
+  {
+    "teams": [
+      "Letonia  ",
+      "Kósovo  "
+    ],
+    "achievements": {
+      "local_win": "1.78",
+      "draw": "2.035",
+      "away_win": "1.896"
+    }
+  },
+  {
+    "teams": [
+      "Suiza  ",
+      "Suecia  "
+    ],
+    "achievements": {
+      "local_win": "1.52",
+      "draw": "2.535",
+      "away_win": "-"
+    }
+  },
+  {
+    "teams": [
+      "Team Vitality  ",
+      "TheMongolz  "
+    ],
+    "achievements": {
+      "local_win": "1.69",
+      "draw": "-",
+      "away_win": "2.168"
+    }
+  },
+  {
+    "teams": [
+      "Hungría  ",
+      "Rumania  "
+    ],
+    "achievements": {
+      "local_win": "1.88",
+      "draw": "1.92",
+      "away_win": "1.88"
+    }
+  },
+  {
+    "teams": [
+      "VfB Stuttgart  ",
+      "FC Bayern München  "
+    ],
+    "achievements": {
+      "local_win": "5.35",
+      "draw": "4.945",
+      "away_win": "1.597"
+    }
+  },
+  {
+    "teams": [
+      "Akhmat  ",
+      "Krylia Sovetov  "
+    ],
+    "achievements": {
+      "local_win": "2.06",
+      "draw": "3.416",
+      "away_win": "3.97"
+    }
+  },
+  {
+    "teams": [
+      "Akron Tolyatti  ",
+      "Orenburg  "
+    ],
+    "achievements": {
+      "local_win": "1.823",
+      "draw": "4.045",
+      "away_win": "4.555"
+    }
+  },
+  {
+    "teams": [
+      "Rubin Kazan  ",
+      "FC Rostov  "
+    ],
+    "achievements": {
+      "local_win": "2.112",
+      "draw": "3.69",
+      "away_win": "3.69"
+    }
+  },
+  {
+    "teams": [
+      "Dynamo Moscú  ",
+      "CSKA Moscú  "
+    ],
+    "achievements": {
+      "local_win": "2.757",
+      "draw": "3.585",
+      "away_win": "2.675"
+    }
+  },
+  {
+    "teams": [
+      "Locales  ",
+      "Visitantes  "
+    ],
+    "achievements": {
+      "local_win": "1.293",
+      "draw": "9.9",
+      "away_win": "5.45"
+    }
+  },
+  {
+    "teams": [
+      "Chelsea  ",
+      "Crystal Palace  "
+    ],
+    "achievements": {
+      "local_win": "1.652",
+      "draw": "4.385",
+      "away_win": "5.2"
+    }
+  },
+  {
+    "teams": [
+      "Nottingham Forest  ",
+      "Brentford  "
+    ],
+    "achievements": {
+      "local_win": "2.15",
+      "draw": "3.565",
+      "away_win": "3.565"
+    }
+  },
+  {
+    "teams": [
+      "Manchester United  ",
+      "Arsenal  "
+    ],
+    "achievements": {
+      "local_win": "4.125",
+      "draw": "3.79",
+      "away_win": "1.925"
+    }
+  },
+  {
+    "teams": [
+      "Locales  ",
+      "Visitantes  "
+    ],
+    "achievements": {
+      "local_win": "1.814",
+      "draw": "6.27",
+      "away_win": "2.726"
+    }
+  },
+  {
+    "teams": [
+      "Mallorca  ",
+      "FC Barcelona  "
+    ],
+    "achievements": {
+      "local_win": "9.22",
+      "draw": "5.41",
+      "away_win": "1.355"
+    }
+  },
+  {
+    "teams": [
+      "Deportivo Alavés  ",
+      "Levante UD  "
+    ],
+    "achievements": {
+      "local_win": "2.277",
+      "draw": "3.17",
+      "away_win": "3.83"
+    }
+  },
+  {
+    "teams": [
+      "Valencia CF  ",
+      "Real Sociedad  "
+    ],
+    "achievements": {
+      "local_win": "2.523",
+      "draw": "3.215",
+      "away_win": "3.24"
+    }
+  },
+  {
+    "teams": [
+      "Locales  ",
+      "Visitantes  "
+    ],
+    "achievements": {
+      "local_win": "3.1",
+      "draw": "6.24",
+      "away_win": "1.691"
+    }
+  },
+  {
+    "teams": [
+      "Celta de Vigo  ",
+      "Getafe  "
+    ],
+    "achievements": {
+      "local_win": "1.811",
+      "draw": "3.64",
+      "away_win": "5.3"
+    }
+  },
+  {
+    "teams": [
+      "Locales  ",
+      "Visitantes  "
+    ],
+    "achievements": {
+      "local_win": "1.82",
+      "draw": "5.2",
+      "away_win": "2.873"
+    }
+  },
+  {
+    "teams": [
+      "OGC Nice  ",
+      "Toulouse FC  "
+    ],
+    "achievements": {
+      "local_win": "2.185",
+      "draw": "3.45",
+      "away_win": "3.73"
+    }
+  },
+  {
+    "teams": [
+      "Stade Brestois 29  ",
+      "LOSC Lille  "
+    ],
+    "achievements": {
+      "local_win": "3.35",
+      "draw": "3.65",
+      "away_win": "2.258"
+    }
+  },
+  {
+    "teams": [
+      "Angers SCO  ",
+      "Paris FC  "
+    ],
+    "achievements": {
+      "local_win": "3.32",
+      "draw": "3.295",
+      "away_win": "2.433"
+    }
+  },
+  {
+    "teams": [
+      "FC Metz  ",
+      "RC Strasbourg  "
+    ],
+    "achievements": {
+      "local_win": "3.525",
+      "draw": "3.585",
+      "away_win": "2.207"
+    }
+  }
+]

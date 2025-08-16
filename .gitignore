@@ -1,0 +1,14 @@
+# Generated files
+/target/
+
+# Cargo
+/Cargo.lock
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
